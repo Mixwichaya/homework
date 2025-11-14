@@ -1,0 +1,675 @@
+<!-- <div class="bg-gray-100 min-h-screen">
+
+  <header class="container mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <nav class="flex justify-between items-center">
+      <span class="text-3xl font-bold text-gray-900">Logo</span>
+
+      <div class="hidden md:flex items-center space-x-6">
+        <a href="#" class="text-gray-600 hover:text-gray-900">Home</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900">How it Work</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900">Rental Details</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900">Why Choose Us</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900">Testimonial</a>
+        <a href="#" class="text-gray-600 hover:text-gray-900 ml-4">Register</a>
+        <a href="#" class="bg-gray-800 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-gray-700">
+          Log in
+        </a>
+      </div>
+
+      <div class="md:hidden">
+        <button class="text-gray-800">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-8 6h8"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-32">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      
+      <div>
+        <span class="text-sm font-semibold text-gray-500 uppercase">100% Trusted Car rentel platform in the Bangladesh</span>
+        <h1 class="text-5xl md:text-6xl font-bold text-gray-900 my-4 leading-tight">
+          FAST AND EASY WAY TO RENT A CAR
+        </h1>
+        <p class="text-gray-600 mb-8 text-lg">
+          Our Car Rental online booking system designed to meet the specific needs of car rental business owners. This easy-to-use car rental software will let you manage.
+        </p>
+        <div class="flex items-center space-x-6">
+          <a href="#" class="bg-gray-800 text-white px-7 py-3 rounded-lg font-medium hover:bg-gray-700 text-lg">
+            Booking Now
+          </a>
+          <a href="#" class="text-gray-800 font-medium text-lg">
+            See all cars
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-3xl overflow-hidden min-h-[400px]">
+        <img 
+          class="w-full h-full object-cover" 
+          src="https://media.tenor.com/EHR3JKmvBVcAAAAM/car-flying-car.gif" 
+          alt="Modern white car parked on a scenic road"
+        >
+      </div>
+      </div>
+  </main>
+
+  <section class="container mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="bg-white rounded-lg shadow-xl p-6 md:p-8 relative -mt-24">
+      
+      <div class="flex items-center space-x-8 mb-6">
+        <label class="flex items-center cursor-pointer">
+          <input type="radio" name="trip-type" class="form-radio h-5 w-5 text-gray-800" checked>
+          <span class="ml-2 text-gray-900 font-semibold text-lg">Pick-Up</span>
+        </label>
+        <label class="flex items-center cursor-pointer">
+          <input type="radio" name="trip-type" class="form-radio h-5 w-5 text-gray-800">
+          <span class="ml-2 text-gray-900 font-semibold text-lg">Drop-Off</span>
+        </label>
+      </div>
+
+      <form class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-5 items-end">
+        
+        <div class="lg:col-span-1">
+          <label class="block text-sm font-medium text-gray-700">Locations</label>
+          <select class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-gray-500 focus:border-gray-500 sm:text-sm rounded-md">
+            <option value="" disabled selected>Select your city</option>
+            <option value="bkk">Bangkok</option>
+            <option value="cnx">Chiang Mai</option>
+            <option value="hkt">Phuket</option>
+          </select>
+        </div>
+        <div class="lg:col-span-1">
+          <label class="block text-sm font-medium text-gray-700">Date</label>
+          <input type="date" class="mt-1 block w-full py-2 px-3 border border-gray-300 rounded-md shadow-sm sm:text-sm">
+        </div>
+        <div class="lg:col-span-1">
+          <label class="block text-sm font-medium text-gray-700">Time</label>
+          <input type="time" class="mt-1 block w-full py-2 px-3 border border-gray-300 rounded-md shadow-sm sm:text-sm h-[42px]">
+        </div>
+        
+        <div class="lg:col-span-1">
+          <label class="block text-sm font-medium text-gray-700">Locations</label>
+          <select class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-gray-500 focus:border-gray-500 sm:text-sm rounded-md">
+            <option value="" disabled selected>Select your city</option>
+            <option value="bkk">Bangkok</option>
+            <option value="cnx">Chiang Mai</option>
+            <option value="hkt">Phuket</option>
+          </select>
+        </div>
+        <div class="lg:col-span-1">
+          <label class="block text-sm font-medium text-gray-700">Date</label>
+          <input type="date" class="mt-1 block w-full py-2 px-3 border border-gray-300 rounded-md shadow-sm sm:text-sm">
+        </div>
+        <div class="lg:col-span-1">
+          <label class="block text-sm font-medium text-gray-700">Time</label>
+          <input type="time" class="mt-1 block w-full py-2 px-3 border border-gray-300 rounded-md shadow-sm sm:text-sm h-[42px]">
+        </div>
+
+        <div class="lg:col-span-1">
+          <button type="submit" class="w-full bg-gray-800 text-white px-6 py-2 rounded-lg font-medium hover:bg-gray-700 h-[42px]">
+            Search
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="bg-white py-16 sm:py-24">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-xl mx-auto text-center">
+        <h2 class="text-4xl font-bold text-gray-900">
+          How it work
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          A high-performing web-based car rental system for any rent-a-car company and website
+        </p>
+      </div>
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-5 md:items-start gap-y-12">
+        <div class="flex flex-col items-center text-center">
+          <div class="flex items-center justify-center bg-gray-100 rounded-2xl p-6">
+            <svg class="w-10 h-10 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-gray-900">Choose Location</h3>
+          <p class="mt-2 text-gray-600 max-w-xs">
+            Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.
+          </p>
+        </div>
+        <div class="hidden md:flex justify-center items-center pt-8">
+          <svg class="w-full text-gray-400 scale-x-150" height="40" viewBox="0 0 250 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 20 C 80 0, 170 40, 250 20" stroke="currentColor" stroke-width="3" stroke-dasharray="8 8" />
+          </svg>
+        </div>
+        <div class="flex flex-col items-center text-center">
+          <div class="flex items-center justify-center bg-gray-100 rounded-2xl p-6">
+            <svg class="w-10 h-10 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-gray-900">Pick-up Date</h3>
+          <p class="mt-2 text-gray-600 max-w-xs">
+            Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.
+          </p>
+        </div>
+        <div class="hidden md:flex justify-center items-center pt-8">
+          <svg class="w-full text-gray-400 scale-x-150" height="40" viewBox="0 0 250 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 20 C 80 40, 170 0, 250 20" stroke="currentColor" stroke-width="3" stroke-dasharray="8 8" />
+          </svg>
+        </div>
+        <div class="flex flex-col items-center text-center">
+          <div class="flex items-center justify-center bg-gray-100 rounded-2xl p-6">
+            <svg class="w-10 h-10 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 14H17.01M7 14H7.01M4 9h16M4 9l-1.5 5.25A2 2 0 004.44 17h15.12a2 2 0 001.94-2.75L19 9H4zM4 9V6a2 2 0 012-2h12a2 2 0 012 2v3" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-gray-900">Book your car</h3>
+          <p class="mt-2 text-gray-600 max-w-xs">
+            Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-16 sm:py-24">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-xl mx-auto text-center">
+        <h2 class="text-4xl font-bold text-gray-900">
+          Most popular car rental deals
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          A high-performing web-based car rental system for any rent-a-car company and website
+        </p>
+      </div>
+
+      <div class="mt-12">
+        <div class="border-b border-gray-200">
+          <nav class="-mb-px flex justify-center space-x-8" aria-label="Tabs">
+            <a href="#" class="border-gray-900 text-gray-900 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+              Popular
+            </a>
+            <a href="#" class="border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+              Large Car
+            </a>
+            <a href="#" class="border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+              Small Car
+            </a>
+            <a href="#" class="border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm">
+              Exclusive Car
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://us-fbcloud.net/wb/data/877/877354-img.r8sp6f.70vnh.jpg" 
+              alt="Silver Nissan Kicks" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+        
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://www.motorival.com/wp-content/uploads/2015/06/2wheel-laugh4.jpg" 
+              alt="Red luxury sports car" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://f.ptcdn.info/667/027/000/1421834926-post175241-o.jpg" 
+              alt="White Porsche Taycan" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://f.ptcdn.info/407/008/000/1376489279-5615585568-o.jpg" 
+              alt="Blue classic convertible car" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://g-pra.com/webboard/showimage.php?table=ans&No=3015713&data=front&date=2013-09-26" 
+              alt="Silver Mercedes-Benz convertible" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8btVabhL6qObj3GuQ6HVHGBZ3vE-WkcaJxA&s" 
+              alt="Black Mercedes-Benz C-Class" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLl4j_vFNadi-eENZlcS24JeYY7WkNXO_ePMbp3wZ4jXiKN5pDhDg4J-gRHgqvOagJr6c&usqp=CAU" 
+              alt="Silver Porsche 911" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-5 flex flex-col justify-between">
+          <div class="flex justify-between items-center">
+            <h4 class="font-semibold text-gray-900">All New Rush</h4>
+            <button class="text-gray-400 hover:text-red-500">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.682l1.318-1.364a4.5 4.5 0 016.364 6.364L12 20.364l-7.682-7.682a4.5 4.5 0 010-6.364z"></path></svg>
+            </button>
+          </div>
+          <div class="rounded-lg overflow-hidden min-h-[150px] my-4">
+            <img 
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQNyeiqAC0a65oyPJjsYF4BpFicOD10hMo6Q&s" 
+              alt="White sports car" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <div>
+              <span class="font-bold text-gray-900">$72.00/</span><span class="text-sm text-gray-500">day</span>
+            </div>
+            <a href="#" class="bg-white text-gray-900 px-4 py-2 rounded-lg text-sm font-medium shadow-sm hover:bg-gray-50">
+              Rent Now
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="mt-12 grid grid-cols-3 items-center">
+        <div></div>
+        <div class="flex justify-center">
+          <a href="#" class="bg-white text-gray-900 px-6 py-2 rounded-lg text-sm font-medium border border-gray-300 hover:bg-gray-50 shadow-sm">
+            Show more car
+          </a>
+        </div>
+        <div class="text-right text-sm text-gray-500">
+          120 Car
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-white py-16 sm:py-24">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-xl mx-auto text-center">
+        <h2 class="text-4xl font-bold text-gray-900">
+          Why choose us
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          A high-performing web-based car rental system for any rent-a-car company and website
+        </p>
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="flex justify-center md:justify-start">
+          <div class="w-full max-w-lg bg-gray-200 rounded-xl overflow-hidden min-h-[350px]">
+            <img 
+              src="https://media.tenor.com/3JrhcGgRkr0AAAAM/omw.gif" 
+              alt="Person choosing a car" 
+              class="w-full h-full object-cover"
+            >
+          </div>
+        </div>
+
+        <div class="space-y-8">
+          <div class="flex items-start">
+            <div class="flex-shrink-0 bg-gray-100 p-4 rounded-xl">
+              <svg class="w-8 h-8 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9l2.5-2.5-2.5 2.5 1.5 1.5M14.5 14.5l-1.5 1.5 2.5 2.5 1.5-1.5-1.5 1.5a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m4.5-5.5h-8A1.5 1.5 0 005 5.5v13A1.5 1.5 0 006.5 20h11A1.5 1.5 0 0019 18.5v-13A1.5 1.5 0 0017.5 4h-8zM12 11h.01M16 11h.01" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m5.612-4.041A2 2 0 0118 4h1a2 2 0 012 2v2M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m5.612-4.041A2 2 0 0118 4h1a2 2 0 012 2v2m-6 2l1.5 1.5M10.5 9l-4.5 4.5" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m5.612-4.041A2 2 0 0118 4h1a2 2 0 012 2v2M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m5.612-4.041A2 2 0 0118 4h1a2 2 0 012 2v2m-6 2l1.5 1.5M10.5 9l-4.5 4.5M16 11H8m8 0H8m8 0H8m8 0H8" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m5.612-4.041A2 2 0 0118 4h1a2 2 0 012 2v2M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684L10.5 9m5.612-4.041A2 2 0 0118 4h1a2 2 0 012 2v2m-6 2l1.5 1.5M10.5 9l-4.5 4.5M16 11h.01M16 11h.01M16 11h.01" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M12 18h.01M12 18h.01M12 18h.01" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.586a2 2 0 010 2.828L11.828 15H9v-2.828l8.586-8.586a2 2 0 012.828 0z" />
+              </svg>
+            </div>
+            <div class="ml-4">
+              <h3 class="text-xl font-semibold text-gray-900">Customer Support</h3>
+              <p class="mt-1 text-gray-600">
+                Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start">
+            <div class="flex-shrink-0 bg-gray-100 p-4 rounded-xl">
+              <svg class="w-8 h-8 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 14V9m0 0a3 3 0 01-3-3V5a3 3 0 013-3h6a3 3 0 013 3v1a3 3 0 01-3 3H9zM3 21v-2a3 3 0 013-3h12a3 3 0 013 3v2M12 14c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z" />
+              </svg>
+            </div>
+            <div class="ml-4">
+              <h3 class="text-xl font-semibold text-gray-900">Best Price Guaranteed</h3>
+              <p class="mt-1 text-gray-600">
+                Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start">
+            <div class="flex-shrink-0 bg-gray-100 p-4 rounded-xl">
+              <svg class="w-8 h-8 text-gray-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div class="ml-4">
+              <h3 class="text-xl font-semibold text-gray-900">Many Location</h3>
+              <p class="mt-1 text-gray-600">
+                Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-gray-100 rounded-xl overflow-hidden min-h-[250px]">
+          <img 
+            src="https://media.tenor.com/l6WxXcrN3u8AAAAM/drifting-small-car.gif" 
+            alt="Car dashboard and steering wheel" 
+            class="w-full h-full object-cover"
+          >
+        </div>
+        <div class="bg-gray-100 rounded-xl overflow-hidden min-h-[250px]">
+          <img 
+            src="https://i.redd.it/a7dseeifbag51.gif" 
+            alt="Hands on a steering wheel" 
+            class="w-full h-full object-cover"
+          >
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-white py-16 sm:py-24">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-xl mx-auto text-center">
+        <h2 class="text-4xl font-bold text-gray-900">
+          Trusted by Thousands of Happy Customer
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          A high-performing web-based car rental system for any rent-a-car company and website
+        </p>
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="bg-gray-100 rounded-xl p-6">
+          <div class="flex justify-between items-start">
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-gray-300"></div> 
+              <div class="ml-4">
+                <h4 class="font-semibold text-gray-900">Viezb Robert</h4>
+                <p class="text-sm text-gray-500">Warsaw, Poland</p>
+              </div>
+            </div>
+            <div class="flex items-center space-x-1 text-gray-800">
+              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.82 5.599a1 1 0 00.95.69h5.885c.969 0 1.371 1.24.588 1.81l-4.76 3.47a1 1 0 00-.364 1.118l1.82 5.598c.3 0 .3 1.682-.78 1.118l-4.76-3.47a1 1 0 00-1.175 0l-4.76 3.47c-.78.564-1.08 0-1.08-1.118l1.82-5.598a1 1 0 00-.364-1.118L2.04 11.026c-.783-.57-.38-1.81.588-1.81h5.885a1 1 0 00.95-.69l1.82-5.599z"></path></svg>
+              <span class="text-sm font-medium">4.5</span>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-600">
+            "Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best".
+          </p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6">
+          <div class="flex justify-between items-start">
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-gray-300"></div> 
+              <div class="ml-4">
+                <h4 class="font-semibold text-gray-900">Viezb Robert</h4>
+                <p class="text-sm text-gray-500">Warsaw, Poland</p>
+              </div>
+            </div>
+            <div class="flex items-center space-x-1 text-gray-800">
+              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.82 5.599a1 1 0 00.95.69h5.885c.969 0 1.371 1.24.588 1.81l-4.76 3.47a1 1 0 00-.364 1.118l1.82 5.598c.3 0 .3 1.682-.78 1.118l-4.76-3.47a1 1 0 00-1.175 0l-4.76 3.47c-.78.564-1.08 0-1.08-1.118l1.82-5.598a1 1 0 00-.364-1.118L2.04 11.026c-.783-.57-.38-1.81.588-1.81h5.885a1 1 0 00.95-.69l1.82-5.599z"></path></svg>
+              <span class="text-sm font-medium">4.5</span>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-600">
+            "Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best".
+          </p>
+        </div>
+
+        <div class="bg-gray-100 rounded-xl p-6">
+          <div class="flex justify-between items-start">
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-gray-300"></div> 
+              <div class="ml-4">
+                <h4 class="font-semibold text-gray-900">Viezb Robert</h4>
+                <p class="text-sm text-gray-500">Warsaw, Poland</p>
+              </div>
+            </div>
+            <div class="flex items-center space-x-1 text-gray-800">
+              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.82 5.599a1 1 0 00.95.69h5.885c.969 0 1.371 1.24.588 1.81l-4.76 3.47a1 1 0 00-.364 1.118l1.82 5.598c.3 0 .3 1.682-.78 1.118l-4.76-3.47a1 1 0 00-1.175 0l-4.76 3.47c-.78.564-1.08 0-1.08-1.118l1.82-5.598a1 1 0 00-.364-1.118L2.04 11.026c-.783-.57-.38-1.81.588-1.81h5.885a1 1 0 00.95-.69l1.82-5.599z"></path></svg>
+              <span class="text-sm font-medium">4.5</span>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-600">
+            "Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best".
+          </p> 
+        </div>
+        
+      </div>
+
+      <div class="mt-12 flex justify-between items-center">
+        <button class="p-2 rounded-full hover:bg-gray-100 text-gray-600">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16l-4-4m0 0l4-4m-4 4h18"></path></svg>
+        </button>
+
+        <div class="flex space-x-2">
+          <div class="w-2 h-2 bg-gray-900 rounded-full cursor-pointer"></div>
+          <div class="w-2 h-2 bg-gray-300 rounded-full cursor-pointer"></div>
+          <div class="w-2 h-2 bg-gray-300 rounded-full cursor-pointer"></div>
+        </div>
+
+        <button class="p-2 rounded-full hover:bg-gray-100 text-gray-600">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+</div> <footer class="bg-gray-800">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+      
+      <div class="lg:col-span-2">
+        <span class="text-3xl font-bold text-white">Logo</span>
+        <p class="mt-4 text-gray-300 max-w-xs">
+          Our vision is to provide convenience and help increase your sales business.
+        </p>
+        <div class="mt-6 flex space-x-4">
+          <a href="#" class="w-8 h-8 bg-white text-gray-800 rounded-full flex items-center justify-center hover:bg-gray-200">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg>
+          </a>
+          <a href="#" class="w-8 h-8 bg-white text-gray-800 rounded-full flex items-center justify-center hover:bg-gray-200">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 4s-.7 2.1-2.1 2.4c.8-.5 1.4-1.3 1.7-2.3-.8.5-1.7.8-2.6.9-.7-.8-1.8-1.2-2.9-1.2-2.2 0-4 1.8-4 4 0 .3 0 .6.1.9-3.3-.2-6.3-1.7-8.3-4.2-.3.6-.5 1.2-.5 1.9 0 1.4.7 2.6 1.8 3.3-.7 0-1.3-.2-1.8-.5v.1c0 1.9 1.4 3.5 3.2 3.9-.3.1-.7.1-1 .1-.2 0-.5 0-.7-.1.5 1.6 2 2.7 3.7 2.7-1.4 1.1-3.1 1.7-5 1.7-.3 0-.7 0-1-.1 1.8 1.1 3.9 1.8 6.1 1.8c7.3 0 11.3-6.1 11.3-11.3 0-.2 0-.4 0-.6.8-.6 1.5-1.3 2-2.1z"></path></svg>
+          </a>
+          <a href="#" class="w-8 h-8 bg-white text-gray-800 rounded-full flex items-center justify-center hover:bg-gray-200">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.053 1.905.248 2.597.498.69.25 1.205.578 1.75.1.068.546.438 1.05.69 1.75.25.692.445 1.427.498 2.597.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.053 1.17-.248 1.905-.498 2.597-.25.69-.578 1.205-1.068 1.75-.546.438-1.05.69-1.75.25-.692.445-1.427.498-2.597.07-1.266.07-1.646.07-4.85s.012-3.584.07-4.85c.053-1.17.248 1.905.498-2.597.25-.69.578-1.205 1.068-1.75.546.438 1.05-.69 1.75-.25.692-.445-1.427.498 2.597-.058 1.266-.07 1.646-.07 4.85zm0-2.163c-3.259 0-3.667.014-4.947.072-1.28.058-2.177.26-2.968.538-.79.278-1.482.618-2.122 1.258-.64.64-0.98 1.332-1.258 2.122-.278.79-.48 1.688-.538 2.968-.058 1.28-.072 1.688-.072 4.947s.014 3.667.072 4.947c.058 1.28.26 2.177.538 2.968.278.79.618 1.482 1.258 2.122.64.64 1.332.98 2.122 1.258.79.278 1.688.48 2.968.538 1.28.058 1.688.072 4.947.072s3.667-.014 4.947-.072c1.28-.058 2.177.26 2.968-.538.79-.278 1.482-.618 2.122-1.258.64-.64.98 1.332 1.258-2.122.278-.79.48-1.688-.538-2.968.058-1.28.072-1.688-.072-4.947s-.014-3.667-.072-4.947c-.058-1.28-.26-2.177-.538-2.968-.278-.79-.618-1.482-1.258-2.122-.64-.64-1.332-.98-2.122-1.258-.79-.278-1.688-.48-2.968-.538-1.28-.058-1.688-.072-4.947-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm6.406-11.845c-.468 0-.845.378-.845.845s.378.845.845.845.845-.378.845-.845-.378-.845-.845-.845z"></path></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div>
+        <h3 class="text-lg font-semibold text-white">About</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">How it works</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Featured</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Partnership</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Bussiness Relation</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-white">Community</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Events</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Blog</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Podcast</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Invite a friend</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold text-white">Socials</h3>
+        <ul class="mt-4 space-y-3">
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Discord</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Instagram</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Twitter</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white text-sm">Facebook</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-6 border-t border-gray-700">
+    <div class="flex flex-col sm:flex-row justify-between items-center text-sm">
+      <p class="text-gray-400">
+        ©2022 Auto Fast. All rights reserved
+      </p>
+      <div class="flex space-x-6 mt-4 sm:mt-0">
+        <a href="#" class="text-gray-400 hover:text-white">Privacy & Policy</a>
+        <a href="#" class="text-gray-400 hover:text-white">Terms & Condition</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="h-20"></div> -->
